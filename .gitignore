@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Unity environment binaries (too large for git, download separately)
+p1_navigation/Banana.app/
+p1_navigation/Banana.app.zip
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Gemini
+.gemini/
